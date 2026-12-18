@@ -1,0 +1,5961 @@
+{
+  "generated_at": "2026-12-18T10:53:30.640254+00:00",
+  "active": {
+    "total_active": 13,
+    "ignored_anomalies": [],
+    "shipments": [
+      {
+        "shipmentId": 537462731,
+        "trackingNumber": "RWM009865962",
+        "shipmentCreationDateTime": {
+          "date": "2026-12-17",
+          "time": "14:21:48"
+        },
+        "shipmentCreationIsoDateTime": "2026-12-17T14:21:48",
+        "modeOfTransport": "ROAD",
+        "serviceType": "groupage",
+        "shipmentReferences": {
+          "packageNumbers": [
+            "00840700557000192594"
+          ],
+          "partyReferences": [
+            {
+              "references": [
+                {
+                  "partyType": "CN",
+                  "referenceType": "AAO",
+                  "referenceName": "Consignee's shipment reference no.",
+                  "referenceValues": [
+                    "RWM009865962"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222337"
+                  ]
+                },
+                {
+                  "partyType": "PU",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222337"
+                  ]
+                },
+                {
+                  "partyType": "NI",
+                  "referenceType": "SL",
+                  "referenceName": "SERVICE LEVEL",
+                  "referenceValues": [
+                    "STANDARD"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "SRN",
+                  "referenceName": "Shipment reference number",
+                  "referenceValues": [
+                    "26-12-0576656"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "TRN",
+                  "referenceName": "Road Tracking Number",
+                  "referenceValues": [
+                    "RWM009865962"
+                  ]
+                },
+                {
+                  "partyType": "PF",
+                  "referenceType": "ZZZ",
+                  "referenceName": "Mutually defined reference number",
+                  "referenceValues": [
+                    "222337"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "shippingInfo": {
+          "incoterm": {
+            "code": "DAP"
+          }
+        },
+        "parties": {
+          "shipper": {
+            "partyType": "SH",
+            "address": {
+              "name": [
+                "MEMPHIS PRODUCTION"
+              ],
+              "street": [
+                "2750 ROUTE MONTPELLIER (DE)"
+              ],
+              "city": [
+                "NIMES"
+              ],
+              "zipCode": "30000",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "consignee": {
+            "partyType": "CN",
+            "address": {
+              "name": [
+                "MEMPHIS RESTAURANT"
+              ],
+              "street": [
+                "1010 ALLEE MONTARAN (DE)"
+              ],
+              "city": [
+                "SARAN"
+              ],
+              "zipCode": "45770",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "printAddress": [
+                "A COTE DU CINEMA PATHE"
+              ]
+            }
+          },
+          "mainParties": [
+            {
+              "cid": "1006562573",
+              "partyType": "CU",
+              "address": {
+                "name": [
+                  "FRFNI42"
+                ]
+              }
+            }
+          ],
+          "internalParties": [
+            {
+              "cid": "1000445954",
+              "partyType": "FF",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 34-MONTPELLIER"
+                ],
+                "street": [
+                  "5 ALLEE DU PIOT"
+                ],
+                "city": [
+                  "GALLARGUES LE MONTUEUX"
+                ],
+                "zipCode": "30660",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "ZAC POLE ACTIF"
+                ]
+              }
+            },
+            {
+              "partyType": "FW",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 45-ORMES"
+                ],
+                "street": [
+                  "25 RUE DU PARADIS"
+                ],
+                "city": [
+                  "ORMES"
+                ],
+                "zipCode": "45140",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "POLE 45"
+                ]
+              }
+            }
+          ]
+        },
+        "freightInfo": {
+          "cargoInfo": {
+            "numberOfPackages": 1,
+            "marksAndNumbers": [
+              "HANDLING UNIT"
+            ],
+            "cargoItems": [
+              {
+                "quantity": {
+                  "value": 1,
+                  "unit": "CLL"
+                },
+                "weight": {
+                  "value": 210,
+                  "unit": "KG"
+                },
+                "descriptionOfGoods": [
+                  "0"
+                ],
+                "marksAndNumbers": [
+                  "HANDLING UNIT"
+                ]
+              }
+            ]
+          },
+          "weight": {
+            "value": 210,
+            "unit": "KG"
+          },
+          "hasDangerousGoods": false
+        },
+        "routing": {
+          "core": {
+            "departureDate": {
+              "flexDateTime": {
+                "date": "2026-12-17",
+                "time": "20:27",
+                "offset": "+01:00"
+              },
+              "dateTime": "2026-12-17T20:27+01:00",
+              "condition": "ACTUAL",
+              "explanation": {
+                "source": "STATUS",
+                "statusCode": "1300"
+              }
+            },
+            "routeLocations": [
+              {
+                "reached": true,
+                "completed": true,
+                "type": "ORIGIN",
+                "location": {
+                  "locationCode": "FRFNI",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "NIMES",
+                  "zipCode": "30000"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "READY_FOR_PICKUP",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17"
+                      },
+                      "dateTime": "2026-12-17T00:00Z",
+                      "condition": "PLANNED",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "0300"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "CARGO_PICKED_UP"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": true,
+                "type": "DEPARTURE",
+                "location": {
+                  "locationCode": "FRGLX",
+                  "unLocationCode": "FRGLX",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Gallargues-Le-Montueux",
+                  "freeTextLocation": "Gallargues-Le-Montueux"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "16:31",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T16:31+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1000"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_DEPARTED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "20:27",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T20:27+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1300"
+                      }
+                    }
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": false,
+                "type": "TRANSIT",
+                "location": {
+                  "locationCode": "FRVSS",
+                  "unLocationCode": "FRVSS",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Villefranche Sur Saone",
+                  "freeTextLocation": "Villefranche Sur Saone"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-18",
+                        "time": "02:59",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-18T02:59+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1410"
+                      }
+                    }
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_DEPARTED"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "ARRIVAL",
+                "location": {
+                  "locationCode": "FRSRN",
+                  "unLocationCode": "FRSRN",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Saran",
+                  "freeTextLocation": "Saran"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "IN_DELIVERY"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "FREIGHT_COLLECTION"
+                  }
+                ]
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DESTINATION",
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_DELIVERED"
+                  }
+                ]
+              }
+            ],
+            "fromLocation": {
+              "locationCode": "FRFNI",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "NIMES",
+              "zipCode": "30000"
+            },
+            "toLocation": {
+              "locationCode": "FRSRN",
+              "unLocationCode": "FRSRN",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "Saran",
+              "freeTextLocation": "Saran"
+            }
+          },
+          "milestoneInfo": {
+            "currentStage": "IN_TRANSIT",
+            "currentMilestone": {
+              "type": "ROUTE_LOCATION_MILESTONE",
+              "actualAchievementDateTime": {
+                "flexDateTime": {
+                  "date": "2026-12-18",
+                  "time": "02:59",
+                  "offset": "+01:00"
+                },
+                "dateTime": "2026-12-18T02:59+01:00",
+                "condition": "ACTUAL",
+                "explanation": {
+                  "source": "STATUS",
+                  "statusCode": "1410"
+                }
+              },
+              "city": "Villefranche Sur Saone",
+              "countryCode": "FR",
+              "key": {
+                "routeLocationType": "TRANSIT",
+                "locationMilestoneType": "VEHICLE_ARRIVED"
+              }
+            },
+            "milestoneDates": [
+              {
+                "type": "TRANSPORT_INFORMATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "14:21:48",
+                    "offset": "Z"
+                  },
+                  "dateTime": "2026-12-17T14:21:48Z",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0141"
+                  }
+                },
+                "key": {
+                  "transportInformationMilestoneType": "BOOKING_SUBMISSION"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "city": "NIMES",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "ORIGIN",
+                  "locationMilestoneType": "READY_FOR_PICKUP"
+                },
+                "plannedAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17"
+                  },
+                  "dateTime": "2026-12-17T00:00Z",
+                  "condition": "PLANNED",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0300"
+                  }
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "16:31",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T16:31+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1000"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "20:27",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T20:27+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1300"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_DEPARTED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-18",
+                    "time": "02:59",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-18T02:59+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1410"
+                  }
+                },
+                "city": "Villefranche Sur Saone",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "TRANSIT",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              }
+            ]
+          }
+        },
+        "emissionInfo": {
+          "co2e": {}
+        },
+        "links": {
+          "documents": "https://gateway.api.kuehne-nagel.com/transport/execution/documentation/shipment/v3/shipments/shipment-id%3A537462731/documents"
+        }
+      },
+      {
+        "shipmentId": 537462667,
+        "trackingNumber": "RWM009858002",
+        "shipmentCreationDateTime": {
+          "date": "2026-12-17",
+          "time": "14:21:48"
+        },
+        "shipmentCreationIsoDateTime": "2026-12-17T14:21:48",
+        "modeOfTransport": "ROAD",
+        "serviceType": "groupage",
+        "shipmentReferences": {
+          "packageNumbers": [
+            "00840700557000191375"
+          ],
+          "partyReferences": [
+            {
+              "references": [
+                {
+                  "partyType": "CN",
+                  "referenceType": "AAO",
+                  "referenceName": "Consignee's shipment reference no.",
+                  "referenceValues": [
+                    "RWM009858002"
+                  ]
+                },
+                {
+                  "partyType": "PU",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222331"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222331"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "BRN",
+                  "referenceName": "Branch",
+                  "referenceValues": [
+                    "51"
+                  ]
+                },
+                {
+                  "partyType": "NI",
+                  "referenceType": "SL",
+                  "referenceName": "SERVICE LEVEL",
+                  "referenceValues": [
+                    "STANDARD"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "SRN",
+                  "referenceName": "Shipment reference number",
+                  "referenceValues": [
+                    "26-12-0576659"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "TRN",
+                  "referenceName": "Road Tracking Number",
+                  "referenceValues": [
+                    "RWM009858002"
+                  ]
+                },
+                {
+                  "partyType": "PF",
+                  "referenceType": "ZZZ",
+                  "referenceName": "Mutually defined reference number",
+                  "referenceValues": [
+                    "222331"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "shippingInfo": {
+          "incoterm": {
+            "code": "DAP"
+          }
+        },
+        "parties": {
+          "shipper": {
+            "partyType": "SH",
+            "address": {
+              "name": [
+                "MEMPHIS PRODUCTION"
+              ],
+              "street": [
+                "2750 ROUTE MONTPELLIER (DE)"
+              ],
+              "city": [
+                "NIMES"
+              ],
+              "zipCode": "30000",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "consignee": {
+            "partyType": "CN",
+            "address": {
+              "name": [
+                "RESTAURANT MEMPHIS"
+              ],
+              "street": [
+                "ZA DES BONNIERES"
+              ],
+              "city": [
+                "CHAMPIGNY"
+              ],
+              "zipCode": "51370",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "printAddress": [
+                "RUE DE LA GARENNE"
+              ]
+            }
+          },
+          "mainParties": [
+            {
+              "cid": "1006562573",
+              "partyType": "CU",
+              "address": {
+                "name": [
+                  "FRFNI42"
+                ]
+              }
+            }
+          ],
+          "internalParties": [
+            {
+              "cid": "1000445954",
+              "partyType": "FF",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 34-MONTPELLIER"
+                ],
+                "street": [
+                  "5 ALLEE DU PIOT"
+                ],
+                "city": [
+                  "GALLARGUES LE MONTUEUX"
+                ],
+                "zipCode": "30660",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "ZAC POLE ACTIF"
+                ]
+              }
+            },
+            {
+              "cid": "1001369921",
+              "partyType": "FW",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 51-REIMS"
+                ],
+                "street": [
+                  "5 RUE DU COMMERCE"
+                ],
+                "city": [
+                  "CORMONTREUIL"
+                ],
+                "zipCode": "51350",
+                "countryCode": "FR",
+                "countryName": "FRANCE"
+              }
+            }
+          ]
+        },
+        "freightInfo": {
+          "cargoInfo": {
+            "numberOfPackages": 1,
+            "marksAndNumbers": [
+              "HANDLING UNIT"
+            ],
+            "cargoItems": [
+              {
+                "quantity": {
+                  "value": 1,
+                  "unit": "CLL"
+                },
+                "weight": {
+                  "value": 210,
+                  "unit": "KG"
+                },
+                "descriptionOfGoods": [
+                  "0"
+                ],
+                "marksAndNumbers": [
+                  "HANDLING UNIT"
+                ]
+              }
+            ]
+          },
+          "weight": {
+            "value": 210,
+            "unit": "KG"
+          },
+          "hasDangerousGoods": false
+        },
+        "routing": {
+          "core": {
+            "departureDate": {
+              "flexDateTime": {
+                "date": "2026-12-17",
+                "time": "19:40",
+                "offset": "+01:00"
+              },
+              "dateTime": "2026-12-17T19:40+01:00",
+              "condition": "ACTUAL",
+              "explanation": {
+                "source": "STATUS",
+                "statusCode": "1300"
+              }
+            },
+            "routeLocations": [
+              {
+                "reached": true,
+                "completed": true,
+                "type": "ORIGIN",
+                "location": {
+                  "locationCode": "FRFNI",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "NIMES",
+                  "zipCode": "30000"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "READY_FOR_PICKUP",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17"
+                      },
+                      "dateTime": "2026-12-17T00:00Z",
+                      "condition": "PLANNED",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "0300"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "CARGO_PICKED_UP"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": true,
+                "type": "DEPARTURE",
+                "location": {
+                  "locationCode": "FRGLX",
+                  "unLocationCode": "FRGLX",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Gallargues-Le-Montueux",
+                  "freeTextLocation": "Gallargues-Le-Montueux"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "16:31",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T16:31+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1000"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_DEPARTED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "19:40",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T19:40+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1300"
+                      }
+                    }
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": false,
+                "type": "TRANSIT",
+                "location": {
+                  "locationCode": "FRBEA",
+                  "unLocationCode": "FRBEA",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Beaune",
+                  "freeTextLocation": "Beaune"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-18",
+                        "time": "04:00",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-18T04:00+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1410"
+                      }
+                    }
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_DEPARTED"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "ARRIVAL",
+                "location": {
+                  "locationCode": "FRRHE",
+                  "unLocationCode": "FRRHE",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Reims",
+                  "freeTextLocation": "Reims"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "IN_DELIVERY"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "FREIGHT_COLLECTION"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DESTINATION",
+                "location": {
+                  "locationCode": "FRCYY",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "CHAMPIGNY",
+                  "zipCode": "51370"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_DELIVERED"
+                  }
+                ]
+              }
+            ],
+            "fromLocation": {
+              "locationCode": "FRFNI",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "NIMES",
+              "zipCode": "30000"
+            },
+            "toLocation": {
+              "locationCode": "FRCYY",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "CHAMPIGNY",
+              "zipCode": "51370"
+            }
+          },
+          "milestoneInfo": {
+            "currentStage": "IN_TRANSIT",
+            "currentMilestone": {
+              "type": "ROUTE_LOCATION_MILESTONE",
+              "actualAchievementDateTime": {
+                "flexDateTime": {
+                  "date": "2026-12-18",
+                  "time": "04:00",
+                  "offset": "+01:00"
+                },
+                "dateTime": "2026-12-18T04:00+01:00",
+                "condition": "ACTUAL",
+                "explanation": {
+                  "source": "STATUS",
+                  "statusCode": "1410"
+                }
+              },
+              "city": "Beaune",
+              "countryCode": "FR",
+              "key": {
+                "routeLocationType": "TRANSIT",
+                "locationMilestoneType": "VEHICLE_ARRIVED"
+              }
+            },
+            "milestoneDates": [
+              {
+                "type": "TRANSPORT_INFORMATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "14:21:48",
+                    "offset": "Z"
+                  },
+                  "dateTime": "2026-12-17T14:21:48Z",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0141"
+                  }
+                },
+                "key": {
+                  "transportInformationMilestoneType": "BOOKING_SUBMISSION"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "city": "NIMES",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "ORIGIN",
+                  "locationMilestoneType": "READY_FOR_PICKUP"
+                },
+                "plannedAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17"
+                  },
+                  "dateTime": "2026-12-17T00:00Z",
+                  "condition": "PLANNED",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0300"
+                  }
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "16:31",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T16:31+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1000"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "19:40",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T19:40+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1300"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_DEPARTED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-18",
+                    "time": "04:00",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-18T04:00+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1410"
+                  }
+                },
+                "city": "Beaune",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "TRANSIT",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              }
+            ]
+          }
+        },
+        "emissionInfo": {
+          "co2e": {}
+        },
+        "links": {
+          "documents": "https://gateway.api.kuehne-nagel.com/transport/execution/documentation/shipment/v3/shipments/shipment-id%3A537462667/documents"
+        }
+      },
+      {
+        "shipmentId": 537462665,
+        "trackingNumber": "RWM009864811",
+        "shipmentCreationDateTime": {
+          "date": "2026-12-17",
+          "time": "14:21:48"
+        },
+        "shipmentCreationIsoDateTime": "2026-12-17T14:21:48",
+        "modeOfTransport": "ROAD",
+        "serviceType": "groupage",
+        "shipmentReferences": {
+          "packageNumbers": [
+            "00840700557000192471"
+          ],
+          "partyReferences": [
+            {
+              "references": [
+                {
+                  "partyType": "CN",
+                  "referenceType": "AAO",
+                  "referenceName": "Consignee's shipment reference no.",
+                  "referenceValues": [
+                    "RWM009864811"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222334"
+                  ]
+                },
+                {
+                  "partyType": "PU",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222334"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "BRN",
+                  "referenceName": "Branch",
+                  "referenceValues": [
+                    "59"
+                  ]
+                },
+                {
+                  "partyType": "NI",
+                  "referenceType": "SL",
+                  "referenceName": "SERVICE LEVEL",
+                  "referenceValues": [
+                    "STANDARD"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "SRN",
+                  "referenceName": "Shipment reference number",
+                  "referenceValues": [
+                    "26-12-0576658"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "TRN",
+                  "referenceName": "Road Tracking Number",
+                  "referenceValues": [
+                    "RWM009864811"
+                  ]
+                },
+                {
+                  "partyType": "PF",
+                  "referenceType": "ZZZ",
+                  "referenceName": "Mutually defined reference number",
+                  "referenceValues": [
+                    "222334"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "shippingInfo": {
+          "incoterm": {
+            "code": "DAP"
+          }
+        },
+        "parties": {
+          "shipper": {
+            "partyType": "SH",
+            "address": {
+              "name": [
+                "MEMPHIS PRODUCTION"
+              ],
+              "street": [
+                "2750 ROUTE MONTPELLIER (DE)"
+              ],
+              "city": [
+                "NIMES"
+              ],
+              "zipCode": "30000",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "consignee": {
+            "partyType": "CN",
+            "address": {
+              "name": [
+                "MEMPHIS RESTAURANT SAINT OMER"
+              ],
+              "street": [
+                "10 ROUTE DES BRUYERES"
+              ],
+              "city": [
+                "LONGUENESSE"
+              ],
+              "zipCode": "62219",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "mainParties": [
+            {
+              "cid": "1006562573",
+              "partyType": "CU",
+              "address": {
+                "name": [
+                  "FRFNI42"
+                ]
+              }
+            }
+          ],
+          "internalParties": [
+            {
+              "cid": "1000445954",
+              "partyType": "FF",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 34-MONTPELLIER"
+                ],
+                "street": [
+                  "5 ALLEE DU PIOT"
+                ],
+                "city": [
+                  "GALLARGUES LE MONTUEUX"
+                ],
+                "zipCode": "30660",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "ZAC POLE ACTIF"
+                ]
+              }
+            },
+            {
+              "partyType": "FW",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 59-ST OMER"
+                ],
+                "street": [
+                  "PARC D ACTIVITES DES ESCARDALLES"
+                ],
+                "city": [
+                  "ST AUGUSTIN"
+                ],
+                "zipCode": "62129",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "486 VOIE PAUL HOCHART"
+                ]
+              }
+            }
+          ]
+        },
+        "freightInfo": {
+          "cargoInfo": {
+            "numberOfPackages": 1,
+            "marksAndNumbers": [
+              "HANDLING UNIT"
+            ],
+            "cargoItems": [
+              {
+                "quantity": {
+                  "value": 1,
+                  "unit": "CLL"
+                },
+                "weight": {
+                  "value": 211,
+                  "unit": "KG"
+                },
+                "descriptionOfGoods": [
+                  "0"
+                ],
+                "marksAndNumbers": [
+                  "HANDLING UNIT"
+                ]
+              }
+            ]
+          },
+          "weight": {
+            "value": 211,
+            "unit": "KG"
+          },
+          "hasDangerousGoods": false
+        },
+        "routing": {
+          "core": {
+            "departureDate": {
+              "flexDateTime": {
+                "date": "2026-12-17",
+                "time": "20:57",
+                "offset": "+01:00"
+              },
+              "dateTime": "2026-12-17T20:57+01:00",
+              "condition": "ACTUAL",
+              "explanation": {
+                "source": "STATUS",
+                "statusCode": "1300"
+              }
+            },
+            "routeLocations": [
+              {
+                "reached": true,
+                "completed": true,
+                "type": "ORIGIN",
+                "location": {
+                  "locationCode": "FRFNI",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "NIMES",
+                  "zipCode": "30000"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "READY_FOR_PICKUP",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17"
+                      },
+                      "dateTime": "2026-12-17T00:00Z",
+                      "condition": "PLANNED",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "0300"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "CARGO_PICKED_UP"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": true,
+                "type": "DEPARTURE",
+                "location": {
+                  "locationCode": "FRGLX",
+                  "unLocationCode": "FRGLX",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Gallargues-Le-Montueux",
+                  "freeTextLocation": "Gallargues-Le-Montueux"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "16:31",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T16:31+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1000"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_DEPARTED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "20:57",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T20:57+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1300"
+                      }
+                    }
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "TRANSIT",
+                "location": {
+                  "locationCode": "FRBEA",
+                  "unLocationCode": "FRBEA",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Beaune",
+                  "freeTextLocation": "Beaune"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_DEPARTED"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "ARRIVAL",
+                "location": {
+                  "locationCode": "FRSTO",
+                  "unLocationCode": "FRSTO",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "St Omer",
+                  "freeTextLocation": "St Omer"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "IN_DELIVERY"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "FREIGHT_COLLECTION"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DESTINATION",
+                "location": {
+                  "locationCode": "FRLGS",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "LONGUENESSE",
+                  "zipCode": "62219"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_DELIVERED"
+                  }
+                ]
+              }
+            ],
+            "fromLocation": {
+              "locationCode": "FRFNI",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "NIMES",
+              "zipCode": "30000"
+            },
+            "toLocation": {
+              "locationCode": "FRLGS",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "LONGUENESSE",
+              "zipCode": "62219"
+            }
+          },
+          "milestoneInfo": {
+            "currentStage": "IN_TRANSIT",
+            "currentMilestone": {
+              "type": "ROUTE_LOCATION_MILESTONE",
+              "actualAchievementDateTime": {
+                "flexDateTime": {
+                  "date": "2026-12-17",
+                  "time": "20:57",
+                  "offset": "+01:00"
+                },
+                "dateTime": "2026-12-17T20:57+01:00",
+                "condition": "ACTUAL",
+                "explanation": {
+                  "source": "STATUS",
+                  "statusCode": "1300"
+                }
+              },
+              "city": "Gallargues-Le-Montueux",
+              "countryCode": "FR",
+              "key": {
+                "routeLocationType": "DEPARTURE",
+                "locationMilestoneType": "VEHICLE_DEPARTED"
+              }
+            },
+            "milestoneDates": [
+              {
+                "type": "TRANSPORT_INFORMATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "14:21:48",
+                    "offset": "Z"
+                  },
+                  "dateTime": "2026-12-17T14:21:48Z",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0141"
+                  }
+                },
+                "key": {
+                  "transportInformationMilestoneType": "BOOKING_SUBMISSION"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "city": "NIMES",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "ORIGIN",
+                  "locationMilestoneType": "READY_FOR_PICKUP"
+                },
+                "plannedAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17"
+                  },
+                  "dateTime": "2026-12-17T00:00Z",
+                  "condition": "PLANNED",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0300"
+                  }
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "16:31",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T16:31+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1000"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "20:57",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T20:57+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1300"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_DEPARTED"
+                }
+              }
+            ]
+          }
+        },
+        "emissionInfo": {
+          "co2e": {}
+        },
+        "links": {
+          "documents": "https://gateway.api.kuehne-nagel.com/transport/execution/documentation/shipment/v3/shipments/shipment-id%3A537462665/documents"
+        }
+      },
+      {
+        "shipmentId": 537462655,
+        "trackingNumber": "RWM009864753",
+        "shipmentCreationDateTime": {
+          "date": "2026-12-17",
+          "time": "14:21:48"
+        },
+        "shipmentCreationIsoDateTime": "2026-12-17T14:21:48",
+        "modeOfTransport": "ROAD",
+        "serviceType": "groupage",
+        "shipmentReferences": {
+          "packageNumbers": [
+            "00840700557000192464"
+          ],
+          "partyReferences": [
+            {
+              "references": [
+                {
+                  "partyType": "CN",
+                  "referenceType": "AAO",
+                  "referenceName": "Consignee's shipment reference no.",
+                  "referenceValues": [
+                    "RWM009864753"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222335"
+                  ]
+                },
+                {
+                  "partyType": "PU",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222335"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "BRN",
+                  "referenceName": "Branch",
+                  "referenceValues": [
+                    "29"
+                  ]
+                },
+                {
+                  "partyType": "NI",
+                  "referenceType": "SL",
+                  "referenceName": "SERVICE LEVEL",
+                  "referenceValues": [
+                    "STANDARD"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "SRN",
+                  "referenceName": "Shipment reference number",
+                  "referenceValues": [
+                    "26-12-0576657"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "TRN",
+                  "referenceName": "Road Tracking Number",
+                  "referenceValues": [
+                    "RWM009864753"
+                  ]
+                },
+                {
+                  "partyType": "PF",
+                  "referenceType": "ZZZ",
+                  "referenceName": "Mutually defined reference number",
+                  "referenceValues": [
+                    "222335"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "shippingInfo": {
+          "incoterm": {
+            "code": "DAP"
+          }
+        },
+        "parties": {
+          "shipper": {
+            "partyType": "SH",
+            "address": {
+              "name": [
+                "MEMPHIS PRODUCTION"
+              ],
+              "street": [
+                "2750 ROUTE MONTPELLIER (DE)"
+              ],
+              "city": [
+                "NIMES"
+              ],
+              "zipCode": "30000",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "consignee": {
+            "partyType": "CN",
+            "address": {
+              "name": [
+                "MEMPHIS"
+              ],
+              "street": [
+                "10 RUE"
+              ],
+              "city": [
+                "GUIPAVAS"
+              ],
+              "zipCode": "29490",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "printAddress": [
+                "PIERRE JAKEZ HELIAS"
+              ]
+            }
+          },
+          "mainParties": [
+            {
+              "cid": "1006562573",
+              "partyType": "CU",
+              "address": {
+                "name": [
+                  "FRFNI42"
+                ]
+              }
+            }
+          ],
+          "internalParties": [
+            {
+              "cid": "1000445954",
+              "partyType": "FF",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 34-MONTPELLIER"
+                ],
+                "street": [
+                  "5 ALLEE DU PIOT"
+                ],
+                "city": [
+                  "GALLARGUES LE MONTUEUX"
+                ],
+                "zipCode": "30660",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "ZAC POLE ACTIF"
+                ]
+              }
+            },
+            {
+              "partyType": "FW",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 29-BREST"
+                ],
+                "street": [
+                  "ZONE ARTISANALE MENEZ BOS"
+                ],
+                "city": [
+                  "ST SEGAL"
+                ],
+                "zipCode": "29590",
+                "countryCode": "FR",
+                "countryName": "FRANCE"
+              }
+            }
+          ]
+        },
+        "freightInfo": {
+          "cargoInfo": {
+            "numberOfPackages": 1,
+            "marksAndNumbers": [
+              "HANDLING UNIT"
+            ],
+            "cargoItems": [
+              {
+                "quantity": {
+                  "value": 1,
+                  "unit": "CLL"
+                },
+                "weight": {
+                  "value": 164,
+                  "unit": "KG"
+                },
+                "descriptionOfGoods": [
+                  "0"
+                ],
+                "marksAndNumbers": [
+                  "HANDLING UNIT"
+                ]
+              }
+            ]
+          },
+          "weight": {
+            "value": 164,
+            "unit": "KG"
+          },
+          "hasDangerousGoods": false
+        },
+        "routing": {
+          "core": {
+            "departureDate": {
+              "flexDateTime": {
+                "date": "2026-12-17",
+                "time": "21:08",
+                "offset": "+01:00"
+              },
+              "dateTime": "2026-12-17T21:08+01:00",
+              "condition": "ACTUAL",
+              "explanation": {
+                "source": "STATUS",
+                "statusCode": "1300"
+              }
+            },
+            "routeLocations": [
+              {
+                "reached": true,
+                "completed": true,
+                "type": "ORIGIN",
+                "location": {
+                  "locationCode": "FRFNI",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "NIMES",
+                  "zipCode": "30000"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "READY_FOR_PICKUP",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17"
+                      },
+                      "dateTime": "2026-12-17T00:00Z",
+                      "condition": "PLANNED",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "0300"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "CARGO_PICKED_UP"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": true,
+                "type": "DEPARTURE",
+                "location": {
+                  "locationCode": "FRGLX",
+                  "unLocationCode": "FRGLX",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Gallargues-Le-Montueux",
+                  "freeTextLocation": "Gallargues-Le-Montueux"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "16:31",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T16:31+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1000"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_DEPARTED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "21:08",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T21:08+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1300"
+                      }
+                    }
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "TRANSIT",
+                "location": {
+                  "locationCode": "FRTUF",
+                  "unLocationCode": "FRTUF",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Tours",
+                  "freeTextLocation": "Tours"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_DEPARTED"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "ARRIVAL",
+                "location": {
+                  "locationCode": "FRBES",
+                  "unLocationCode": "FRBES",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Brest",
+                  "freeTextLocation": "Brest"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "IN_DELIVERY"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "FREIGHT_COLLECTION"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DESTINATION",
+                "location": {
+                  "locationCode": "FRGPV",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "GUIPAVAS",
+                  "zipCode": "29490"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_DELIVERED"
+                  }
+                ]
+              }
+            ],
+            "fromLocation": {
+              "locationCode": "FRFNI",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "NIMES",
+              "zipCode": "30000"
+            },
+            "toLocation": {
+              "locationCode": "FRGPV",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "GUIPAVAS",
+              "zipCode": "29490"
+            }
+          },
+          "milestoneInfo": {
+            "currentStage": "IN_TRANSIT",
+            "currentMilestone": {
+              "type": "ROUTE_LOCATION_MILESTONE",
+              "actualAchievementDateTime": {
+                "flexDateTime": {
+                  "date": "2026-12-17",
+                  "time": "21:08",
+                  "offset": "+01:00"
+                },
+                "dateTime": "2026-12-17T21:08+01:00",
+                "condition": "ACTUAL",
+                "explanation": {
+                  "source": "STATUS",
+                  "statusCode": "1300"
+                }
+              },
+              "city": "Gallargues-Le-Montueux",
+              "countryCode": "FR",
+              "key": {
+                "routeLocationType": "DEPARTURE",
+                "locationMilestoneType": "VEHICLE_DEPARTED"
+              }
+            },
+            "milestoneDates": [
+              {
+                "type": "TRANSPORT_INFORMATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "14:21:48",
+                    "offset": "Z"
+                  },
+                  "dateTime": "2026-12-17T14:21:48Z",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0141"
+                  }
+                },
+                "key": {
+                  "transportInformationMilestoneType": "BOOKING_SUBMISSION"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "city": "NIMES",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "ORIGIN",
+                  "locationMilestoneType": "READY_FOR_PICKUP"
+                },
+                "plannedAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17"
+                  },
+                  "dateTime": "2026-12-17T00:00Z",
+                  "condition": "PLANNED",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0300"
+                  }
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "16:31",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T16:31+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1000"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "21:08",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T21:08+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1300"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_DEPARTED"
+                }
+              }
+            ]
+          }
+        },
+        "emissionInfo": {
+          "co2e": {}
+        },
+        "links": {
+          "documents": "https://gateway.api.kuehne-nagel.com/transport/execution/documentation/shipment/v3/shipments/shipment-id%3A537462655/documents"
+        }
+      },
+      {
+        "shipmentId": 537462421,
+        "trackingNumber": "RWM009865789",
+        "shipmentCreationDateTime": {
+          "date": "2026-12-17",
+          "time": "14:21:48"
+        },
+        "shipmentCreationIsoDateTime": "2026-12-17T14:21:48",
+        "modeOfTransport": "ROAD",
+        "serviceType": "groupage",
+        "shipmentReferences": {
+          "packageNumbers": [
+            "00840700557000192549"
+          ],
+          "partyReferences": [
+            {
+              "references": [
+                {
+                  "partyType": "CN",
+                  "referenceType": "AAO",
+                  "referenceName": "Consignee's shipment reference no.",
+                  "referenceValues": [
+                    "RWM009865789"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222336"
+                  ]
+                },
+                {
+                  "partyType": "PU",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222336"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "BRN",
+                  "referenceName": "Branch",
+                  "referenceValues": [
+                    "26"
+                  ]
+                },
+                {
+                  "partyType": "NI",
+                  "referenceType": "SL",
+                  "referenceName": "SERVICE LEVEL",
+                  "referenceValues": [
+                    "STANDARD"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "SRN",
+                  "referenceName": "Shipment reference number",
+                  "referenceValues": [
+                    "26-12-0576653"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "TRN",
+                  "referenceName": "Road Tracking Number",
+                  "referenceValues": [
+                    "RWM009865789"
+                  ]
+                },
+                {
+                  "partyType": "PF",
+                  "referenceType": "ZZZ",
+                  "referenceName": "Mutually defined reference number",
+                  "referenceValues": [
+                    "222336"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "shippingInfo": {
+          "incoterm": {
+            "code": "DAP"
+          }
+        },
+        "parties": {
+          "shipper": {
+            "partyType": "SH",
+            "address": {
+              "name": [
+                "MEMPHIS PRODUCTION"
+              ],
+              "street": [
+                "2750 ROUTE MONTPELLIER (DE)"
+              ],
+              "city": [
+                "NIMES"
+              ],
+              "zipCode": "30000",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "consignee": {
+            "partyType": "CN",
+            "address": {
+              "name": [
+                "MEMPHIS RESTAURANT VALENCEVALENCE"
+              ],
+              "street": [
+                "ZONE DE LAYE"
+              ],
+              "city": [
+                "ST MARCEL LES VALENCE"
+              ],
+              "zipCode": "26320",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "mainParties": [
+            {
+              "cid": "1006562573",
+              "partyType": "CU",
+              "address": {
+                "name": [
+                  "FRFNI42"
+                ]
+              }
+            }
+          ],
+          "internalParties": [
+            {
+              "cid": "1000445954",
+              "partyType": "FF",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 34-MONTPELLIER"
+                ],
+                "street": [
+                  "5 ALLEE DU PIOT"
+                ],
+                "city": [
+                  "GALLARGUES LE MONTUEUX"
+                ],
+                "zipCode": "30660",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "ZAC POLE ACTIF"
+                ]
+              }
+            },
+            {
+              "cid": "1001369981",
+              "partyType": "FW",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 26-VALENCE"
+                ],
+                "street": [
+                  "130 AVENUE DE MARSEILLE"
+                ],
+                "city": [
+                  "VALENCE"
+                ],
+                "zipCode": "26000",
+                "countryCode": "FR",
+                "countryName": "FRANCE"
+              }
+            }
+          ]
+        },
+        "freightInfo": {
+          "cargoInfo": {
+            "numberOfPackages": 1,
+            "marksAndNumbers": [
+              "HANDLING UNIT"
+            ],
+            "cargoItems": [
+              {
+                "quantity": {
+                  "value": 1,
+                  "unit": "CLL"
+                },
+                "weight": {
+                  "value": 190,
+                  "unit": "KG"
+                },
+                "descriptionOfGoods": [
+                  "0"
+                ],
+                "marksAndNumbers": [
+                  "HANDLING UNIT"
+                ]
+              }
+            ]
+          },
+          "weight": {
+            "value": 190,
+            "unit": "KG"
+          },
+          "hasDangerousGoods": false
+        },
+        "routing": {
+          "core": {
+            "departureDate": {
+              "flexDateTime": {
+                "date": "2026-12-17",
+                "time": "20:07",
+                "offset": "+01:00"
+              },
+              "dateTime": "2026-12-17T20:07+01:00",
+              "condition": "ACTUAL",
+              "explanation": {
+                "source": "STATUS",
+                "statusCode": "1300"
+              }
+            },
+            "arrivalDate": {
+              "flexDateTime": {
+                "date": "2026-12-18",
+                "time": "01:12",
+                "offset": "+01:00"
+              },
+              "dateTime": "2026-12-18T01:12+01:00",
+              "condition": "ACTUAL",
+              "explanation": {
+                "source": "STATUS",
+                "statusCode": "1410"
+              }
+            },
+            "routeLocations": [
+              {
+                "reached": true,
+                "completed": true,
+                "type": "ORIGIN",
+                "location": {
+                  "locationCode": "FRFNI",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "NIMES",
+                  "zipCode": "30000"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "READY_FOR_PICKUP",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17"
+                      },
+                      "dateTime": "2026-12-17T00:00Z",
+                      "condition": "PLANNED",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "0300"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "CARGO_PICKED_UP"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": true,
+                "type": "DEPARTURE",
+                "location": {
+                  "locationCode": "FRGLX",
+                  "unLocationCode": "FRGLX",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Gallargues-Le-Montueux",
+                  "freeTextLocation": "Gallargues-Le-Montueux"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "16:31",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T16:31+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1000"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_DEPARTED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "20:07",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T20:07+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1300"
+                      }
+                    }
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": false,
+                "type": "ARRIVAL",
+                "location": {
+                  "locationCode": "FRVAF",
+                  "unLocationCode": "FRVAF",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Valence",
+                  "freeTextLocation": "Valence"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-18",
+                        "time": "01:12",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-18T01:12+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1410"
+                      }
+                    }
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "IN_DELIVERY"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "FREIGHT_COLLECTION"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DESTINATION",
+                "location": {
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "freeTextLocation": "ST MARCEL LES VALENCE",
+                  "zipCode": "26320"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_DELIVERED"
+                  }
+                ]
+              }
+            ],
+            "fromLocation": {
+              "locationCode": "FRFNI",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "NIMES",
+              "zipCode": "30000"
+            },
+            "toLocation": {
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "freeTextLocation": "ST MARCEL LES VALENCE",
+              "zipCode": "26320"
+            }
+          },
+          "milestoneInfo": {
+            "currentStage": "IN_TRANSIT",
+            "currentMilestone": {
+              "type": "ROUTE_LOCATION_MILESTONE",
+              "actualAchievementDateTime": {
+                "flexDateTime": {
+                  "date": "2026-12-18",
+                  "time": "01:12",
+                  "offset": "+01:00"
+                },
+                "dateTime": "2026-12-18T01:12+01:00",
+                "condition": "ACTUAL",
+                "explanation": {
+                  "source": "STATUS",
+                  "statusCode": "1410"
+                }
+              },
+              "city": "Valence",
+              "countryCode": "FR",
+              "key": {
+                "routeLocationType": "ARRIVAL",
+                "locationMilestoneType": "VEHICLE_ARRIVED"
+              }
+            },
+            "milestoneDates": [
+              {
+                "type": "TRANSPORT_INFORMATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "14:21:48",
+                    "offset": "Z"
+                  },
+                  "dateTime": "2026-12-17T14:21:48Z",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0141"
+                  }
+                },
+                "key": {
+                  "transportInformationMilestoneType": "BOOKING_SUBMISSION"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "city": "NIMES",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "ORIGIN",
+                  "locationMilestoneType": "READY_FOR_PICKUP"
+                },
+                "plannedAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17"
+                  },
+                  "dateTime": "2026-12-17T00:00Z",
+                  "condition": "PLANNED",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0300"
+                  }
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "16:31",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T16:31+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1000"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "20:07",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T20:07+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1300"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_DEPARTED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-18",
+                    "time": "01:12",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-18T01:12+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1410"
+                  }
+                },
+                "city": "Valence",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "ARRIVAL",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              }
+            ]
+          }
+        },
+        "emissionInfo": {
+          "co2e": {}
+        },
+        "links": {
+          "documents": "https://gateway.api.kuehne-nagel.com/transport/execution/documentation/shipment/v3/shipments/shipment-id%3A537462421/documents"
+        }
+      },
+      {
+        "shipmentId": 537451885,
+        "trackingNumber": "RWM009864538",
+        "shipmentCreationDateTime": {
+          "date": "2026-12-17",
+          "time": "14:21:48"
+        },
+        "shipmentCreationIsoDateTime": "2026-12-17T14:21:48",
+        "modeOfTransport": "ROAD",
+        "serviceType": "groupage",
+        "shipmentReferences": {
+          "packageNumbers": [
+            "00840700557000192419",
+            "00840700557000192426",
+            "00840700557000192433"
+          ],
+          "partyReferences": [
+            {
+              "references": [
+                {
+                  "partyType": "CN",
+                  "referenceType": "AAO",
+                  "referenceName": "Consignee's shipment reference no.",
+                  "referenceValues": [
+                    "RWM009864538"
+                  ]
+                },
+                {
+                  "partyType": "PU",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222333"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222333"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "BRN",
+                  "referenceName": "Branch",
+                  "referenceValues": [
+                    "44"
+                  ]
+                },
+                {
+                  "partyType": "NI",
+                  "referenceType": "SL",
+                  "referenceName": "SERVICE LEVEL",
+                  "referenceValues": [
+                    "STANDARD"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "SRN",
+                  "referenceName": "Shipment reference number",
+                  "referenceValues": [
+                    "26-12-0576651"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "TRN",
+                  "referenceName": "Road Tracking Number",
+                  "referenceValues": [
+                    "RWM009864538"
+                  ]
+                },
+                {
+                  "partyType": "PF",
+                  "referenceType": "ZZZ",
+                  "referenceName": "Mutually defined reference number",
+                  "referenceValues": [
+                    "222333"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "shippingInfo": {
+          "incoterm": {
+            "code": "DAP"
+          }
+        },
+        "parties": {
+          "shipper": {
+            "partyType": "SH",
+            "address": {
+              "name": [
+                "MEMPHIS PRODUCTION"
+              ],
+              "street": [
+                "2750 ROUTE MONTPELLIER (DE)"
+              ],
+              "city": [
+                "NIMES"
+              ],
+              "zipCode": "30000",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "consignee": {
+            "partyType": "CN",
+            "address": {
+              "name": [
+                "MEMPHIS RESTAURANT"
+              ],
+              "street": [
+                "14 RUE MARIE CURIE"
+              ],
+              "city": [
+                "ST SEBASTIEN SUR LOIRE"
+              ],
+              "zipCode": "44230",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "mainParties": [
+            {
+              "cid": "1006562573",
+              "partyType": "CU",
+              "address": {
+                "name": [
+                  "FRFNI42"
+                ]
+              }
+            }
+          ],
+          "internalParties": [
+            {
+              "cid": "1000445954",
+              "partyType": "FF",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 34-MONTPELLIER"
+                ],
+                "street": [
+                  "5 ALLEE DU PIOT"
+                ],
+                "city": [
+                  "GALLARGUES LE MONTUEUX"
+                ],
+                "zipCode": "30660",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "ZAC POLE ACTIF"
+                ]
+              }
+            },
+            {
+              "cid": "1000961569",
+              "partyType": "FW",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 44-NANTES"
+                ],
+                "street": [
+                  "AVENUE ANTOINE DE ST EXUPERY"
+                ],
+                "city": [
+                  "ST AIGNAN GRANDLIEU"
+                ],
+                "zipCode": "44860",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "ZI AEROPORTUAIRE NANTES ATLANTIQUE"
+                ]
+              }
+            }
+          ]
+        },
+        "freightInfo": {
+          "cargoInfo": {
+            "numberOfPackages": 3,
+            "marksAndNumbers": [
+              "HANDLING UNIT"
+            ],
+            "cargoItems": [
+              {
+                "quantity": {
+                  "value": 3,
+                  "unit": "CLL"
+                },
+                "weight": {
+                  "value": 825,
+                  "unit": "KG"
+                },
+                "descriptionOfGoods": [
+                  "0"
+                ],
+                "marksAndNumbers": [
+                  "HANDLING UNIT"
+                ]
+              }
+            ]
+          },
+          "weight": {
+            "value": 825,
+            "unit": "KG"
+          },
+          "hasDangerousGoods": false
+        },
+        "routing": {
+          "core": {
+            "departureDate": {
+              "flexDateTime": {
+                "date": "2026-12-17",
+                "time": "21:08",
+                "offset": "+01:00"
+              },
+              "dateTime": "2026-12-17T21:08+01:00",
+              "condition": "ACTUAL",
+              "explanation": {
+                "source": "STATUS",
+                "statusCode": "1300"
+              }
+            },
+            "routeLocations": [
+              {
+                "reached": true,
+                "completed": true,
+                "type": "ORIGIN",
+                "location": {
+                  "locationCode": "FRFNI",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "NIMES",
+                  "zipCode": "30000"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "READY_FOR_PICKUP",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17"
+                      },
+                      "dateTime": "2026-12-17T00:00Z",
+                      "condition": "PLANNED",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "0300"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "CARGO_PICKED_UP"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": true,
+                "type": "DEPARTURE",
+                "location": {
+                  "locationCode": "FRGLX",
+                  "unLocationCode": "FRGLX",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Gallargues-Le-Montueux",
+                  "freeTextLocation": "Gallargues-Le-Montueux"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "16:31",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T16:31+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1000"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_DEPARTED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "21:08",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T21:08+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1300"
+                      }
+                    }
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "TRANSIT",
+                "location": {
+                  "locationCode": "FRTUF",
+                  "unLocationCode": "FRTUF",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Tours",
+                  "freeTextLocation": "Tours"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_DEPARTED"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "ARRIVAL",
+                "location": {
+                  "locationCode": "FRNTE",
+                  "unLocationCode": "FRNTE",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Nantes",
+                  "freeTextLocation": "Nantes"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "IN_DELIVERY"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "FREIGHT_COLLECTION"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DESTINATION",
+                "location": {
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "freeTextLocation": "ST SEBASTIEN SUR LOIRE",
+                  "zipCode": "44230"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_DELIVERED"
+                  }
+                ]
+              }
+            ],
+            "fromLocation": {
+              "locationCode": "FRFNI",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "NIMES",
+              "zipCode": "30000"
+            },
+            "toLocation": {
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "freeTextLocation": "ST SEBASTIEN SUR LOIRE",
+              "zipCode": "44230"
+            }
+          },
+          "milestoneInfo": {
+            "currentStage": "IN_TRANSIT",
+            "currentMilestone": {
+              "type": "ROUTE_LOCATION_MILESTONE",
+              "actualAchievementDateTime": {
+                "flexDateTime": {
+                  "date": "2026-12-17",
+                  "time": "21:08",
+                  "offset": "+01:00"
+                },
+                "dateTime": "2026-12-17T21:08+01:00",
+                "condition": "ACTUAL",
+                "explanation": {
+                  "source": "STATUS",
+                  "statusCode": "1300"
+                }
+              },
+              "city": "Gallargues-Le-Montueux",
+              "countryCode": "FR",
+              "key": {
+                "routeLocationType": "DEPARTURE",
+                "locationMilestoneType": "VEHICLE_DEPARTED"
+              }
+            },
+            "milestoneDates": [
+              {
+                "type": "TRANSPORT_INFORMATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "14:21:48",
+                    "offset": "Z"
+                  },
+                  "dateTime": "2026-12-17T14:21:48Z",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0141"
+                  }
+                },
+                "key": {
+                  "transportInformationMilestoneType": "BOOKING_SUBMISSION"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "city": "NIMES",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "ORIGIN",
+                  "locationMilestoneType": "READY_FOR_PICKUP"
+                },
+                "plannedAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17"
+                  },
+                  "dateTime": "2026-12-17T00:00Z",
+                  "condition": "PLANNED",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0300"
+                  }
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "16:31",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T16:31+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1000"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "21:08",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T21:08+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1300"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_DEPARTED"
+                }
+              }
+            ]
+          }
+        },
+        "emissionInfo": {
+          "co2e": {}
+        },
+        "links": {
+          "documents": "https://gateway.api.kuehne-nagel.com/transport/execution/documentation/shipment/v3/shipments/shipment-id%3A537451885/documents"
+        }
+      },
+      {
+        "shipmentId": 537321234,
+        "trackingNumber": "RWM009851064",
+        "shipmentCreationDateTime": {
+          "date": "2026-12-16",
+          "time": "13:25:01"
+        },
+        "shipmentCreationIsoDateTime": "2026-12-16T13:25:01",
+        "modeOfTransport": "ROAD",
+        "serviceType": "groupage",
+        "shipmentReferences": {
+          "packageNumbers": [
+            "00840700557000189808"
+          ],
+          "partyReferences": [
+            {
+              "references": [
+                {
+                  "partyType": "CN",
+                  "referenceType": "AAO",
+                  "referenceName": "Consignee's shipment reference no.",
+                  "referenceValues": [
+                    "RWM009851064"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222326"
+                  ]
+                },
+                {
+                  "partyType": "PU",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "222326"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "BRN",
+                  "referenceName": "Branch",
+                  "referenceValues": [
+                    "26"
+                  ]
+                },
+                {
+                  "partyType": "NI",
+                  "referenceType": "SL",
+                  "referenceName": "SERVICE LEVEL",
+                  "referenceValues": [
+                    "STANDARD"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "SRN",
+                  "referenceName": "Shipment reference number",
+                  "referenceValues": [
+                    "26-12-0532949"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "TRN",
+                  "referenceName": "Road Tracking Number",
+                  "referenceValues": [
+                    "RWM009851064"
+                  ]
+                },
+                {
+                  "partyType": "PF",
+                  "referenceType": "ZZZ",
+                  "referenceName": "Mutually defined reference number",
+                  "referenceValues": [
+                    "222326"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "shippingInfo": {
+          "incoterm": {
+            "code": "DAP"
+          }
+        },
+        "parties": {
+          "shipper": {
+            "partyType": "SH",
+            "address": {
+              "name": [
+                "MEMPHIS PRODUCTION"
+              ],
+              "street": [
+                "2750 ROUTE MONTPELLIER (DE)"
+              ],
+              "city": [
+                "NIMES"
+              ],
+              "zipCode": "30000",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "consignee": {
+            "partyType": "CN",
+            "address": {
+              "name": [
+                "RESTAURANT LE CHALETRestaurant Le C"
+              ],
+              "street": [
+                "QUARTIER LES CHAUMATTES"
+              ],
+              "city": [
+                "LE DEVOLUY"
+              ],
+              "zipCode": "05250",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "printAddress": [
+                "SARL SALU"
+              ]
+            }
+          },
+          "mainParties": [
+            {
+              "cid": "1006562573",
+              "partyType": "CU",
+              "address": {
+                "name": [
+                  "FRFNI42"
+                ]
+              }
+            }
+          ],
+          "internalParties": [
+            {
+              "cid": "1000445954",
+              "partyType": "FF",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 34-MONTPELLIER"
+                ],
+                "street": [
+                  "5 ALLEE DU PIOT"
+                ],
+                "city": [
+                  "GALLARGUES LE MONTUEUX"
+                ],
+                "zipCode": "30660",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "ZAC POLE ACTIF"
+                ]
+              }
+            },
+            {
+              "cid": "1001369981",
+              "partyType": "FW",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 26-VALENCE"
+                ],
+                "street": [
+                  "130 AVENUE DE MARSEILLE"
+                ],
+                "city": [
+                  "VALENCE"
+                ],
+                "zipCode": "26000",
+                "countryCode": "FR",
+                "countryName": "FRANCE"
+              }
+            }
+          ]
+        },
+        "freightInfo": {
+          "cargoInfo": {
+            "numberOfPackages": 1,
+            "marksAndNumbers": [
+              "HANDLING UNIT"
+            ],
+            "cargoItems": [
+              {
+                "quantity": {
+                  "value": 1,
+                  "unit": "CLL"
+                },
+                "weight": {
+                  "value": 149,
+                  "unit": "KG"
+                },
+                "descriptionOfGoods": [
+                  "0"
+                ],
+                "marksAndNumbers": [
+                  "HANDLING UNIT"
+                ]
+              }
+            ]
+          },
+          "weight": {
+            "value": 149,
+            "unit": "KG"
+          },
+          "hasDangerousGoods": false
+        },
+        "routing": {
+          "core": {
+            "departureDate": {
+              "flexDateTime": {
+                "date": "2026-12-16",
+                "time": "21:18",
+                "offset": "+01:00"
+              },
+              "dateTime": "2026-12-16T21:18+01:00",
+              "condition": "ACTUAL",
+              "explanation": {
+                "source": "STATUS",
+                "statusCode": "1300"
+              }
+            },
+            "arrivalDate": {
+              "flexDateTime": {
+                "date": "2026-12-17",
+                "time": "02:40",
+                "offset": "+01:00"
+              },
+              "dateTime": "2026-12-17T02:40+01:00",
+              "condition": "ACTUAL",
+              "explanation": {
+                "source": "STATUS",
+                "statusCode": "1410"
+              }
+            },
+            "routeLocations": [
+              {
+                "reached": true,
+                "completed": true,
+                "type": "ORIGIN",
+                "location": {
+                  "locationCode": "FRFNI",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "NIMES",
+                  "zipCode": "30000"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "READY_FOR_PICKUP",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-16"
+                      },
+                      "dateTime": "2026-12-16T00:00Z",
+                      "condition": "PLANNED",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "0300"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "CARGO_PICKED_UP"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": true,
+                "type": "DEPARTURE",
+                "location": {
+                  "locationCode": "FRGLX",
+                  "unLocationCode": "FRGLX",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Gallargues-Le-Montueux",
+                  "freeTextLocation": "Gallargues-Le-Montueux"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-16",
+                        "time": "16:26",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-16T16:26+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1000"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_DEPARTED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-16",
+                        "time": "21:18",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-16T21:18+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1300"
+                      }
+                    }
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": false,
+                "type": "ARRIVAL",
+                "location": {
+                  "locationCode": "FRVAF",
+                  "unLocationCode": "FRVAF",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Valence",
+                  "freeTextLocation": "Valence"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-17",
+                        "time": "02:40",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-17T02:40+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1410"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "IN_DELIVERY",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-12-18",
+                        "time": "08:19",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-12-18T08:19+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "2600"
+                      }
+                    }
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "FREIGHT_COLLECTION"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DESTINATION",
+                "location": {
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "freeTextLocation": "LE DEVOLUY",
+                  "zipCode": "05250"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_DELIVERED"
+                  }
+                ]
+              }
+            ],
+            "fromLocation": {
+              "locationCode": "FRFNI",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "NIMES",
+              "zipCode": "30000"
+            },
+            "toLocation": {
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "freeTextLocation": "LE DEVOLUY",
+              "zipCode": "05250"
+            }
+          },
+          "milestoneInfo": {
+            "currentStage": "IN_TRANSIT",
+            "currentMilestone": {
+              "type": "ROUTE_LOCATION_MILESTONE",
+              "actualAchievementDateTime": {
+                "flexDateTime": {
+                  "date": "2026-12-18",
+                  "time": "08:19",
+                  "offset": "+01:00"
+                },
+                "dateTime": "2026-12-18T08:19+01:00",
+                "condition": "ACTUAL",
+                "explanation": {
+                  "source": "STATUS",
+                  "statusCode": "2600"
+                }
+              },
+              "city": "Valence",
+              "countryCode": "FR",
+              "key": {
+                "routeLocationType": "ARRIVAL",
+                "locationMilestoneType": "IN_DELIVERY"
+              }
+            },
+            "milestoneDates": [
+              {
+                "type": "TRANSPORT_INFORMATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-16",
+                    "time": "13:25:01",
+                    "offset": "Z"
+                  },
+                  "dateTime": "2026-12-16T13:25:01Z",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0141"
+                  }
+                },
+                "key": {
+                  "transportInformationMilestoneType": "BOOKING_SUBMISSION"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "city": "NIMES",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "ORIGIN",
+                  "locationMilestoneType": "READY_FOR_PICKUP"
+                },
+                "plannedAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-16"
+                  },
+                  "dateTime": "2026-12-16T00:00Z",
+                  "condition": "PLANNED",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0300"
+                  }
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-16",
+                    "time": "16:26",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-16T16:26+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1000"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-16",
+                    "time": "21:18",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-16T21:18+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1300"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_DEPARTED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-17",
+                    "time": "02:40",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-17T02:40+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1410"
+                  }
+                },
+                "city": "Valence",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "ARRIVAL",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-12-18",
+                    "time": "08:19",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-12-18T08:19+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "2600"
+                  }
+                },
+                "city": "Valence",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "ARRIVAL",
+                  "locationMilestoneType": "IN_DELIVERY"
+                }
+              }
+            ]
+          }
+        },
+        "emissionInfo": {
+          "co2e": {}
+        },
+        "links": {
+          "documents": "https://gateway.api.kuehne-nagel.com/transport/execution/documentation/shipment/v3/shipments/shipment-id%3A537321234/documents"
+        }
+      },
+      {
+        "shipmentId": 402047203,
+        "trackingNumber": "26E005048064",
+        "shipmentCreationDateTime": {
+          "date": "2026-01-09",
+          "time": "15:32:36"
+        },
+        "shipmentCreationIsoDateTime": "2026-01-09T15:32:36",
+        "modeOfTransport": "ROAD",
+        "serviceType": "groupage",
+        "shipmentReferences": {
+          "partyReferences": [
+            {
+              "references": [
+                {
+                  "partyType": "CN",
+                  "referenceType": "AAO",
+                  "referenceName": "Consignee's shipment reference no.",
+                  "referenceValues": [
+                    "5003256"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "5003256"
+                  ]
+                },
+                {
+                  "partyType": "NI",
+                  "referenceType": "SL",
+                  "referenceName": "SERVICE LEVEL",
+                  "referenceValues": [
+                    "STANDARD"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "SRN",
+                  "referenceName": "Shipment reference number",
+                  "referenceValues": [
+                    "EU-5048064"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "TRN",
+                  "referenceName": "Road Tracking Number",
+                  "referenceValues": [
+                    "26E005048064"
+                  ]
+                },
+                {
+                  "partyType": "PF",
+                  "referenceType": "ZZZ",
+                  "referenceName": "Mutually defined reference number",
+                  "referenceValues": [
+                    "5003256"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "shippingInfo": {
+          "incoterm": {
+            "code": "EXW"
+          }
+        },
+        "parties": {
+          "shipper": {
+            "partyType": "SH",
+            "address": {
+              "name": [
+                "MEMPHIS RESTAURANT LOMME"
+              ],
+              "street": [
+                "1 RUE DU CHATEAU D ISSENGHIEN"
+              ],
+              "city": [
+                "LOMME"
+              ],
+              "zipCode": "59160",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "consignee": {
+            "partyType": "CN",
+            "address": {
+              "name": [
+                "MEMPHIS PRODUCTION"
+              ],
+              "street": [
+                "2750 ROUTE MONTPELLIER (DE)"
+              ],
+              "city": [
+                "NIMES"
+              ],
+              "zipCode": "30000",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "mainParties": [
+            {
+              "cid": "1006562573",
+              "partyType": "CU",
+              "address": {
+                "name": [
+                  "FRFNI42"
+                ]
+              }
+            }
+          ],
+          "internalParties": [
+            {
+              "cid": "1001039534",
+              "partyType": "FF",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 62-HARNES"
+                ],
+                "street": [
+                  "PARC ENTREPRISE DE LA MOTE DU BOIS"
+                ],
+                "city": [
+                  "HARNES"
+                ],
+                "zipCode": "62440",
+                "countryCode": "FR",
+                "countryName": "FRANCE"
+              }
+            }
+          ]
+        },
+        "freightInfo": {
+          "cargoInfo": {
+            "numberOfPackages": 1,
+            "marksAndNumbers": [
+              "HANDLING UNIT"
+            ],
+            "cargoItems": [
+              {
+                "quantity": {
+                  "value": 1,
+                  "unit": "CLL"
+                },
+                "weight": {
+                  "value": 482,
+                  "unit": "KG"
+                },
+                "descriptionOfGoods": [
+                  "Various Goods"
+                ],
+                "marksAndNumbers": [
+                  "HANDLING UNIT"
+                ]
+              }
+            ]
+          },
+          "weight": {
+            "value": 482,
+            "unit": "KG"
+          },
+          "hasDangerousGoods": false
+        },
+        "routing": {
+          "core": {
+            "routeLocations": [
+              {
+                "reached": false,
+                "completed": false,
+                "type": "ORIGIN",
+                "location": {
+                  "locationCode": "FRLOM",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "LOMME",
+                  "zipCode": "59160"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "READY_FOR_PICKUP"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_PICKED_UP"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DEPARTURE",
+                "location": {
+                  "locationCode": "FRHRN",
+                  "unLocationCode": "FRHRN",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Harnes",
+                  "freeTextLocation": "Harnes"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_DEPARTED"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "ARRIVAL",
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "IN_DELIVERY"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "FREIGHT_COLLECTION"
+                  }
+                ]
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DESTINATION",
+                "location": {
+                  "locationCode": "FRFNI",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "NIMES",
+                  "zipCode": "30000"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_DELIVERED"
+                  }
+                ]
+              }
+            ],
+            "fromLocation": {
+              "locationCode": "FRLOM",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "LOMME",
+              "zipCode": "59160"
+            },
+            "toLocation": {
+              "locationCode": "FRFNI",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "NIMES",
+              "zipCode": "30000"
+            }
+          },
+          "milestoneInfo": {
+            "currentStage": "BOOKED",
+            "currentMilestone": {
+              "type": "TRANSPORT_INFORMATION_MILESTONE",
+              "actualAchievementDateTime": {
+                "flexDateTime": {
+                  "date": "2026-01-09",
+                  "time": "15:30",
+                  "offset": "+01:00"
+                },
+                "dateTime": "2026-01-09T15:30+01:00",
+                "condition": "ACTUAL",
+                "explanation": {
+                  "source": "STATUS",
+                  "statusCode": "0100"
+                }
+              },
+              "key": {
+                "transportInformationMilestoneType": "BOOKING_CONFIRMATION"
+              }
+            },
+            "milestoneDates": [
+              {
+                "type": "TRANSPORT_INFORMATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-01-09",
+                    "time": "15:30",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-01-09T15:30+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0100"
+                  }
+                },
+                "key": {
+                  "transportInformationMilestoneType": "BOOKING_CONFIRMATION"
+                }
+              }
+            ]
+          }
+        },
+        "emissionInfo": {
+          "co2e": {}
+        },
+        "links": {
+          "documents": "https://gateway.api.kuehne-nagel.com/transport/execution/documentation/shipment/v3/shipments/shipment-id%3A402047203/documents"
+        }
+      },
+      {
+        "shipmentId": 401340641,
+        "trackingNumber": "25E005041478",
+        "shipmentCreationDateTime": {
+          "date": "2025-12-31",
+          "time": "14:18:27"
+        },
+        "shipmentCreationIsoDateTime": "2025-12-31T14:18:27",
+        "modeOfTransport": "ROAD",
+        "serviceType": "groupage",
+        "shipmentReferences": {
+          "partyReferences": [
+            {
+              "references": [
+                {
+                  "partyType": "CN",
+                  "referenceType": "AAO",
+                  "referenceName": "Consignee's shipment reference no.",
+                  "referenceValues": [
+                    "5003254"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "5003254"
+                  ]
+                },
+                {
+                  "partyType": "NI",
+                  "referenceType": "SL",
+                  "referenceName": "SERVICE LEVEL",
+                  "referenceValues": [
+                    "STANDARD"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "SRN",
+                  "referenceName": "Shipment reference number",
+                  "referenceValues": [
+                    "EU-5041478"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "TRN",
+                  "referenceName": "Road Tracking Number",
+                  "referenceValues": [
+                    "25E005041478"
+                  ]
+                },
+                {
+                  "partyType": "PF",
+                  "referenceType": "ZZZ",
+                  "referenceName": "Mutually defined reference number",
+                  "referenceValues": [
+                    "5003254"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "shippingInfo": {
+          "incoterm": {
+            "code": "DAP"
+          }
+        },
+        "parties": {
+          "shipper": {
+            "partyType": "SH",
+            "address": {
+              "name": [
+                "MEMPHIS RESTAURANT LOMME"
+              ],
+              "street": [
+                "1 RUE DU CHATEAU D ISSENGHIEN"
+              ],
+              "city": [
+                "LOMME"
+              ],
+              "zipCode": "59160",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "consignee": {
+            "partyType": "CN",
+            "address": {
+              "name": [
+                "MEMPHIS RESTAURANT LE MANS"
+              ],
+              "street": [
+                "1000 RUE  JEAN DE VIGNOLLES"
+              ],
+              "city": [
+                "ST SATURNIN"
+              ],
+              "zipCode": "72650",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "printAddress": [
+                "ZAC DU MOULIN AUX MOINES"
+              ]
+            }
+          },
+          "mainParties": [
+            {
+              "cid": "1006562573",
+              "partyType": "CU",
+              "address": {
+                "name": [
+                  "FRFNI42"
+                ]
+              }
+            }
+          ],
+          "internalParties": [
+            {
+              "cid": "1001039534",
+              "partyType": "FF",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 62-HARNES"
+                ],
+                "street": [
+                  "PARC ENTREPRISE DE LA MOTE DU BOIS"
+                ],
+                "city": [
+                  "HARNES"
+                ],
+                "zipCode": "62440",
+                "countryCode": "FR",
+                "countryName": "FRANCE"
+              }
+            }
+          ]
+        },
+        "freightInfo": {
+          "cargoInfo": {
+            "numberOfPackages": 1,
+            "marksAndNumbers": [
+              "HANDLING UNIT"
+            ],
+            "cargoItems": [
+              {
+                "quantity": {
+                  "value": 1,
+                  "unit": "CLL"
+                },
+                "weight": {
+                  "value": 241,
+                  "unit": "KG"
+                },
+                "descriptionOfGoods": [
+                  "Various Goods"
+                ],
+                "marksAndNumbers": [
+                  "HANDLING UNIT"
+                ]
+              }
+            ]
+          },
+          "weight": {
+            "value": 241,
+            "unit": "KG"
+          },
+          "hasDangerousGoods": false
+        },
+        "routing": {
+          "core": {
+            "routeLocations": [
+              {
+                "reached": false,
+                "completed": false,
+                "type": "ORIGIN",
+                "location": {
+                  "locationCode": "FRLOM",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "LOMME",
+                  "zipCode": "59160"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "READY_FOR_PICKUP"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_PICKED_UP"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DEPARTURE",
+                "location": {
+                  "locationCode": "FRHRN",
+                  "unLocationCode": "FRHRN",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Harnes",
+                  "freeTextLocation": "Harnes"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_DEPARTED"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "ARRIVAL",
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "IN_DELIVERY"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "FREIGHT_COLLECTION"
+                  }
+                ]
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DESTINATION",
+                "location": {
+                  "locationCode": "FRSS2",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "ST SATURNIN",
+                  "zipCode": "72650"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_DELIVERED"
+                  }
+                ]
+              }
+            ],
+            "fromLocation": {
+              "locationCode": "FRLOM",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "LOMME",
+              "zipCode": "59160"
+            },
+            "toLocation": {
+              "locationCode": "FRSS2",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "ST SATURNIN",
+              "zipCode": "72650"
+            }
+          },
+          "milestoneInfo": {
+            "currentStage": "BOOKED",
+            "currentMilestone": {
+              "type": "TRANSPORT_INFORMATION_MILESTONE",
+              "actualAchievementDateTime": {
+                "flexDateTime": {
+                  "date": "2025-12-31",
+                  "time": "14:42",
+                  "offset": "+01:00"
+                },
+                "dateTime": "2025-12-31T14:42+01:00",
+                "condition": "ACTUAL",
+                "explanation": {
+                  "source": "STATUS",
+                  "statusCode": "0100"
+                }
+              },
+              "key": {
+                "transportInformationMilestoneType": "BOOKING_CONFIRMATION"
+              }
+            },
+            "milestoneDates": [
+              {
+                "type": "TRANSPORT_INFORMATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2025-12-31",
+                    "time": "14:42",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2025-12-31T14:42+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0100"
+                  }
+                },
+                "key": {
+                  "transportInformationMilestoneType": "BOOKING_CONFIRMATION"
+                }
+              }
+            ]
+          }
+        },
+        "emissionInfo": {
+          "co2e": {}
+        },
+        "links": {
+          "documents": "https://gateway.api.kuehne-nagel.com/transport/execution/documentation/shipment/v3/shipments/shipment-id%3A401340641/documents"
+        }
+      },
+      {
+        "shipmentId": 401340634,
+        "trackingNumber": "25E005041506",
+        "shipmentCreationDateTime": {
+          "date": "2025-12-31",
+          "time": "14:18:26"
+        },
+        "shipmentCreationIsoDateTime": "2025-12-31T14:18:26",
+        "modeOfTransport": "ROAD",
+        "serviceType": "groupage",
+        "shipmentReferences": {
+          "partyReferences": [
+            {
+              "references": [
+                {
+                  "partyType": "NI",
+                  "referenceType": "SL",
+                  "referenceName": "SERVICE LEVEL",
+                  "referenceValues": [
+                    "STANDARD"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "SRN",
+                  "referenceName": "Shipment reference number",
+                  "referenceValues": [
+                    "EU-5041506"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "TRN",
+                  "referenceName": "Road Tracking Number",
+                  "referenceValues": [
+                    "25E005041506"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "shippingInfo": {
+          "incoterm": {
+            "code": "EXW"
+          }
+        },
+        "parties": {
+          "shipper": {
+            "partyType": "SH",
+            "address": {
+              "name": [
+                "MEMPHIS RESTAURANT LOMME"
+              ],
+              "street": [
+                "1 RUE DU CHATEAU D ISSENGHIEN"
+              ],
+              "city": [
+                "LOMME"
+              ],
+              "zipCode": "59160",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "consignee": {
+            "partyType": "CN",
+            "address": {
+              "name": [
+                "MEMPHIS PRODUCTION"
+              ],
+              "street": [
+                "2750 ROUTE MONTPELLIER (DE)"
+              ],
+              "city": [
+                "NIMES"
+              ],
+              "zipCode": "30000",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "mainParties": [
+            {
+              "cid": "1006562573",
+              "partyType": "CU",
+              "address": {
+                "name": [
+                  "FRFNI42"
+                ]
+              }
+            }
+          ],
+          "internalParties": [
+            {
+              "cid": "1001039534",
+              "partyType": "FF",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 62-HARNES"
+                ],
+                "street": [
+                  "PARC ENTREPRISE DE LA MOTE DU BOIS"
+                ],
+                "city": [
+                  "HARNES"
+                ],
+                "zipCode": "62440",
+                "countryCode": "FR",
+                "countryName": "FRANCE"
+              }
+            }
+          ]
+        },
+        "freightInfo": {
+          "cargoInfo": {
+            "numberOfPackages": 1,
+            "marksAndNumbers": [
+              "HANDLING UNIT"
+            ],
+            "cargoItems": [
+              {
+                "quantity": {
+                  "value": 1,
+                  "unit": "CLL"
+                },
+                "weight": {
+                  "value": 248,
+                  "unit": "KG"
+                },
+                "descriptionOfGoods": [
+                  "Various Goods"
+                ],
+                "marksAndNumbers": [
+                  "HANDLING UNIT"
+                ]
+              }
+            ]
+          },
+          "weight": {
+            "value": 248,
+            "unit": "KG"
+          },
+          "hasDangerousGoods": false
+        },
+        "routing": {
+          "core": {
+            "routeLocations": [
+              {
+                "reached": false,
+                "completed": false,
+                "type": "ORIGIN",
+                "location": {
+                  "locationCode": "FRLOM",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "LOMME",
+                  "zipCode": "59160"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "READY_FOR_PICKUP"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_PICKED_UP"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DEPARTURE",
+                "location": {
+                  "locationCode": "FRHRN",
+                  "unLocationCode": "FRHRN",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Harnes",
+                  "freeTextLocation": "Harnes"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_DEPARTED"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "ARRIVAL",
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "IN_DELIVERY"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "FREIGHT_COLLECTION"
+                  }
+                ]
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DESTINATION",
+                "location": {
+                  "locationCode": "FRFNI",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "NIMES",
+                  "zipCode": "30000"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_DELIVERED"
+                  }
+                ]
+              }
+            ],
+            "fromLocation": {
+              "locationCode": "FRLOM",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "LOMME",
+              "zipCode": "59160"
+            },
+            "toLocation": {
+              "locationCode": "FRFNI",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "NIMES",
+              "zipCode": "30000"
+            }
+          },
+          "milestoneInfo": {
+            "currentStage": "BOOKED",
+            "currentMilestone": {
+              "type": "TRANSPORT_INFORMATION_MILESTONE",
+              "actualAchievementDateTime": {
+                "flexDateTime": {
+                  "date": "2025-12-31",
+                  "time": "15:05",
+                  "offset": "+01:00"
+                },
+                "dateTime": "2025-12-31T15:05+01:00",
+                "condition": "ACTUAL",
+                "explanation": {
+                  "source": "STATUS",
+                  "statusCode": "0100"
+                }
+              },
+              "key": {
+                "transportInformationMilestoneType": "BOOKING_CONFIRMATION"
+              }
+            },
+            "milestoneDates": [
+              {
+                "type": "TRANSPORT_INFORMATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2025-12-31",
+                    "time": "15:05",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2025-12-31T15:05+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0100"
+                  }
+                },
+                "key": {
+                  "transportInformationMilestoneType": "BOOKING_CONFIRMATION"
+                }
+              }
+            ]
+          }
+        },
+        "emissionInfo": {
+          "co2e": {}
+        },
+        "links": {
+          "documents": "https://gateway.api.kuehne-nagel.com/transport/execution/documentation/shipment/v3/shipments/shipment-id%3A401340634/documents"
+        }
+      },
+      {
+        "shipmentId": 401224547,
+        "trackingNumber": "25A120757977",
+        "shipmentCreationDateTime": {
+          "date": "2025-12-29",
+          "time": "13:18:37"
+        },
+        "shipmentCreationIsoDateTime": "2025-12-29T13:18:37",
+        "modeOfTransport": "ROAD",
+        "serviceType": "groupage",
+        "shipmentReferences": {
+          "packageNumbers": [
+            "*7207224015276901105003254001300"
+          ],
+          "partyReferences": [
+            {
+              "references": [
+                {
+                  "partyType": "CN",
+                  "referenceType": "AAO",
+                  "referenceName": "Consignee's shipment reference no.",
+                  "referenceValues": [
+                    "5003254"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "5003254"
+                  ]
+                },
+                {
+                  "partyType": "NI",
+                  "referenceType": "SL",
+                  "referenceName": "SERVICE LEVEL",
+                  "referenceValues": [
+                    "STANDARD"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "SRN",
+                  "referenceName": "Shipment reference number",
+                  "referenceValues": [
+                    "25-12-0757977"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "TRN",
+                  "referenceName": "Road Tracking Number",
+                  "referenceValues": [
+                    "25A120757977"
+                  ]
+                },
+                {
+                  "partyType": "PF",
+                  "referenceType": "ZZZ",
+                  "referenceName": "Mutually defined reference number",
+                  "referenceValues": [
+                    "5003254"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "shippingInfo": {
+          "incoterm": {
+            "code": "DAP"
+          }
+        },
+        "parties": {
+          "shipper": {
+            "partyType": "SH",
+            "address": {
+              "name": [
+                "MEMPHIS PRODUCTION"
+              ],
+              "street": [
+                "2750 ROUTE MONTPELLIER (DE)"
+              ],
+              "city": [
+                "NIMES"
+              ],
+              "zipCode": "30000",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "consignee": {
+            "partyType": "CN",
+            "address": {
+              "name": [
+                "MEMPHIS RESTAURANT LE MANS"
+              ],
+              "street": [
+                "ZAC DU MOULIN AUX MOINES"
+              ],
+              "city": [
+                "ST SATURNIN"
+              ],
+              "zipCode": "72650",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "printAddress": [
+                "1000 RUE JEAN DE VIGNOLLES"
+              ]
+            }
+          },
+          "mainParties": [
+            {
+              "cid": "1006562573",
+              "partyType": "CU",
+              "address": {
+                "name": [
+                  "FRFNI42"
+                ]
+              }
+            }
+          ],
+          "internalParties": [
+            {
+              "cid": "1000445954",
+              "partyType": "FF",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 34-MONTPELLIER"
+                ],
+                "street": [
+                  "5 ALLEE DU PIOT"
+                ],
+                "city": [
+                  "GALLARGUES LE MONTUEUX"
+                ],
+                "zipCode": "30660",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "ZAC POLE ACTIF"
+                ]
+              }
+            },
+            {
+              "cid": "1001233773",
+              "partyType": "FW",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 72-LE MANS"
+                ],
+                "street": [
+                  "ESPACE D ACTIVITES DE L ETOILE"
+                ],
+                "city": [
+                  "TRANGE"
+                ],
+                "zipCode": "72650",
+                "countryCode": "FR",
+                "countryName": "FRANCE"
+              }
+            }
+          ]
+        },
+        "freightInfo": {
+          "cargoInfo": {
+            "numberOfPackages": 1,
+            "marksAndNumbers": [
+              "HANDLING UNIT"
+            ],
+            "cargoItems": [
+              {
+                "quantity": {
+                  "value": 1,
+                  "unit": "CLL"
+                },
+                "weight": {
+                  "value": 247,
+                  "unit": "KG"
+                },
+                "descriptionOfGoods": [
+                  "MATERIEL POUR RESTAURANT"
+                ],
+                "marksAndNumbers": [
+                  "HANDLING UNIT"
+                ]
+              }
+            ]
+          },
+          "weight": {
+            "value": 247,
+            "unit": "KG"
+          },
+          "hasDangerousGoods": false
+        },
+        "routing": {
+          "core": {
+            "departureDate": {
+              "flexDateTime": {
+                "date": "2025-12-30",
+                "time": "18:42",
+                "offset": "+01:00"
+              },
+              "dateTime": "2025-12-30T18:42+01:00",
+              "condition": "ACTUAL",
+              "explanation": {
+                "source": "STATUS",
+                "statusCode": "1300"
+              }
+            },
+            "arrivalDate": {
+              "flexDateTime": {
+                "date": "2026-01-08",
+                "time": "16:08",
+                "offset": "+01:00"
+              },
+              "dateTime": "2026-01-08T16:08+01:00",
+              "condition": "ACTUAL",
+              "explanation": {
+                "source": "STATUS",
+                "statusCode": "1410"
+              }
+            },
+            "routeLocations": [
+              {
+                "reached": true,
+                "completed": true,
+                "type": "ORIGIN",
+                "location": {
+                  "locationCode": "FRFNI",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "NIMES",
+                  "zipCode": "30000"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "READY_FOR_PICKUP"
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "CARGO_PICKED_UP"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": true,
+                "type": "DEPARTURE",
+                "location": {
+                  "locationCode": "FRGLX",
+                  "unLocationCode": "FRGLX",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Gallargues-Le-Montueux",
+                  "freeTextLocation": "Gallargues-Le-Montueux"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2025-12-29",
+                        "time": "13:58",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2025-12-29T13:58+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1000"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_DEPARTED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2025-12-30",
+                        "time": "18:42",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2025-12-30T18:42+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1300"
+                      }
+                    }
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": true,
+                "type": "TRANSIT",
+                "location": {
+                  "locationCode": "FRTUF",
+                  "unLocationCode": "FRTUF",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Tours",
+                  "freeTextLocation": "Tours"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-01-05",
+                        "time": "16:39",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-01-05T16:39+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1410"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_DEPARTED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-01-06",
+                        "time": "20:56",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-01-06T20:56+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1300"
+                      }
+                    }
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": false,
+                "type": "ARRIVAL",
+                "location": {
+                  "locationCode": "FRLME",
+                  "unLocationCode": "FRLME",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Le Mans",
+                  "freeTextLocation": "Le Mans"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2026-01-08",
+                        "time": "16:08",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2026-01-08T16:08+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1410"
+                      }
+                    }
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "IN_DELIVERY"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "FREIGHT_COLLECTION"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DESTINATION",
+                "location": {
+                  "locationCode": "FRSS2",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "ST SATURNIN",
+                  "zipCode": "72650"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_DELIVERED"
+                  }
+                ]
+              }
+            ],
+            "fromLocation": {
+              "locationCode": "FRFNI",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "NIMES",
+              "zipCode": "30000"
+            },
+            "toLocation": {
+              "locationCode": "FRSS2",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "ST SATURNIN",
+              "zipCode": "72650"
+            }
+          },
+          "milestoneInfo": {
+            "currentStage": "IN_TRANSIT",
+            "currentMilestone": {
+              "type": "TRANSPORT_INFORMATION_MILESTONE",
+              "actualAchievementDateTime": {
+                "flexDateTime": {
+                  "date": "2026-01-08",
+                  "time": "16:44",
+                  "offset": "+01:00"
+                },
+                "dateTime": "2026-01-08T16:44+01:00",
+                "condition": "ACTUAL",
+                "explanation": {
+                  "source": "STATUS",
+                  "statusCode": "3039"
+                }
+              },
+              "key": {
+                "transportInformationMilestoneType": "DELIVERY_ATTEMPT_FAILED"
+              }
+            },
+            "milestoneDates": [
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2025-12-29",
+                    "time": "13:58",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2025-12-29T13:58+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1000"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2025-12-30",
+                    "time": "18:42",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2025-12-30T18:42+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1300"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_DEPARTED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-01-05",
+                    "time": "16:39",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-01-05T16:39+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1410"
+                  }
+                },
+                "city": "Tours",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "TRANSIT",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-01-06",
+                    "time": "20:56",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-01-06T20:56+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1300"
+                  }
+                },
+                "city": "Tours",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "TRANSIT",
+                  "locationMilestoneType": "VEHICLE_DEPARTED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-01-08",
+                    "time": "16:08",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-01-08T16:08+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1410"
+                  }
+                },
+                "city": "Le Mans",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "ARRIVAL",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              },
+              {
+                "type": "TRANSPORT_INFORMATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2026-01-08",
+                    "time": "16:44",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2026-01-08T16:44+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "3039"
+                  }
+                },
+                "key": {
+                  "transportInformationMilestoneType": "DELIVERY_ATTEMPT_FAILED"
+                }
+              }
+            ]
+          }
+        },
+        "emissionInfo": {
+          "co2e": {}
+        },
+        "links": {
+          "documents": "https://gateway.api.kuehne-nagel.com/transport/execution/documentation/shipment/v3/shipments/shipment-id%3A401224547/documents"
+        }
+      },
+      {
+        "shipmentId": 401002264,
+        "trackingNumber": "25A120680957",
+        "shipmentCreationDateTime": {
+          "date": "2025-12-22",
+          "time": "15:19:49"
+        },
+        "shipmentCreationIsoDateTime": "2025-12-22T15:19:49",
+        "modeOfTransport": "ROAD",
+        "serviceType": "groupage",
+        "shipmentReferences": {
+          "packageNumbers": [
+            "*8508524015276901105003243001300"
+          ],
+          "partyReferences": [
+            {
+              "references": [
+                {
+                  "partyType": "CN",
+                  "referenceType": "AAO",
+                  "referenceName": "Consignee's shipment reference no.",
+                  "referenceValues": [
+                    "5003243"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "ABO",
+                  "referenceName": "Originator's Reference Number",
+                  "referenceValues": [
+                    "5003243"
+                  ]
+                },
+                {
+                  "partyType": "NI",
+                  "referenceType": "SL",
+                  "referenceName": "SERVICE LEVEL",
+                  "referenceValues": [
+                    "STANDARD"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "SRN",
+                  "referenceName": "Shipment reference number",
+                  "referenceValues": [
+                    "25-12-0680957"
+                  ]
+                },
+                {
+                  "partyType": "SH",
+                  "referenceType": "TRN",
+                  "referenceName": "Road Tracking Number",
+                  "referenceValues": [
+                    "25A120680957"
+                  ]
+                },
+                {
+                  "partyType": "PF",
+                  "referenceType": "ZZZ",
+                  "referenceName": "Mutually defined reference number",
+                  "referenceValues": [
+                    "5003243"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "shippingInfo": {
+          "incoterm": {
+            "code": "DAP"
+          }
+        },
+        "parties": {
+          "shipper": {
+            "partyType": "SH",
+            "address": {
+              "name": [
+                "MEMPHIS PRODUCTION"
+              ],
+              "street": [
+                "2750 ROUTE MONTPELLIER (DE)"
+              ],
+              "city": [
+                "NIMES"
+              ],
+              "zipCode": "30000",
+              "countryCode": "FR",
+              "countryName": "FRANCE"
+            }
+          },
+          "consignee": {
+            "partyType": "CN",
+            "address": {
+              "name": [
+                "MEMPHIS RESTAURANT LES SABLES D'OLO"
+              ],
+              "street": [
+                "87 AVENUE FRANCOIS MITTERAND"
+              ],
+              "city": [
+                "OLONNE SUR MER"
+              ],
+              "zipCode": "85340",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "printAddress": [
+                "CENTRE COMMERCIAL YLIUM"
+              ]
+            }
+          },
+          "mainParties": [
+            {
+              "cid": "1006562573",
+              "partyType": "CU",
+              "address": {
+                "name": [
+                  "FRFNI42"
+                ]
+              }
+            }
+          ],
+          "internalParties": [
+            {
+              "cid": "1000445954",
+              "partyType": "FF",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 34-MONTPELLIER"
+                ],
+                "street": [
+                  "5 ALLEE DU PIOT"
+                ],
+                "city": [
+                  "GALLARGUES LE MONTUEUX"
+                ],
+                "zipCode": "30660",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "ZAC POLE ACTIF"
+                ]
+              }
+            },
+            {
+              "cid": "1002404117",
+              "partyType": "FW",
+              "address": {
+                "name": [
+                  "KUEHNE+NAGEL 85-LA ROCHE SUR YON"
+                ],
+                "street": [
+                  "DU CHAMP RENARD"
+                ],
+                "city": [
+                  "LES ESSARTS"
+                ],
+                "zipCode": "85140",
+                "countryCode": "FR",
+                "countryName": "FRANCE",
+                "printAddress": [
+                  "PARC D ACTIVITE DE LA BELLE ENTREE"
+                ]
+              }
+            }
+          ]
+        },
+        "freightInfo": {
+          "cargoInfo": {
+            "numberOfPackages": 1,
+            "marksAndNumbers": [
+              "HANDLING UNIT"
+            ],
+            "cargoItems": [
+              {
+                "quantity": {
+                  "value": 1,
+                  "unit": "CLL"
+                },
+                "weight": {
+                  "value": 235,
+                  "unit": "KG"
+                },
+                "descriptionOfGoods": [
+                  "MATERIEL POUR RESTAURANT"
+                ],
+                "marksAndNumbers": [
+                  "HANDLING UNIT"
+                ]
+              }
+            ]
+          },
+          "weight": {
+            "value": 235,
+            "unit": "KG"
+          },
+          "hasDangerousGoods": false
+        },
+        "routing": {
+          "core": {
+            "departureDate": {
+              "flexDateTime": {
+                "date": "2025-12-23",
+                "time": "13:41",
+                "offset": "+01:00"
+              },
+              "dateTime": "2025-12-23T13:41+01:00",
+              "condition": "ACTUAL",
+              "explanation": {
+                "source": "STATUS",
+                "statusCode": "1300"
+              }
+            },
+            "routeLocations": [
+              {
+                "reached": true,
+                "completed": true,
+                "type": "ORIGIN",
+                "location": {
+                  "locationCode": "FRFNI",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "NIMES",
+                  "zipCode": "30000"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "READY_FOR_PICKUP"
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "CARGO_PICKED_UP"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": true,
+                "completed": true,
+                "type": "DEPARTURE",
+                "location": {
+                  "locationCode": "FRGLX",
+                  "unLocationCode": "FRGLX",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Gallargues-Le-Montueux",
+                  "freeTextLocation": "Gallargues-Le-Montueux"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_ARRIVED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2025-12-22",
+                        "time": "15:43",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2025-12-22T15:43+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1000"
+                      }
+                    }
+                  },
+                  {
+                    "reached": true,
+                    "locationMilestoneType": "VEHICLE_DEPARTED",
+                    "achievementDateTime": {
+                      "flexDateTime": {
+                        "date": "2025-12-23",
+                        "time": "13:41",
+                        "offset": "+01:00"
+                      },
+                      "dateTime": "2025-12-23T13:41+01:00",
+                      "condition": "ACTUAL",
+                      "explanation": {
+                        "source": "STATUS",
+                        "statusCode": "1300"
+                      }
+                    }
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "TRANSIT",
+                "location": {
+                  "locationCode": "FRTUF",
+                  "unLocationCode": "FRTUF",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "Tours",
+                  "freeTextLocation": "Tours"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_DEPARTED"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "ARRIVAL",
+                "location": {
+                  "locationCode": "FREDM",
+                  "unLocationCode": "FREDM",
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "internationalName": "La Roche",
+                  "freeTextLocation": "La Roche"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "IN_DELIVERY"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "FREIGHT_COLLECTION"
+                  }
+                ],
+                "outgoingVehicle": {}
+              },
+              {
+                "reached": false,
+                "completed": false,
+                "type": "DESTINATION",
+                "location": {
+                  "countryCode": "FR",
+                  "countryName": "FRANCE",
+                  "freeTextLocation": "OLONNE SUR MER",
+                  "zipCode": "85340"
+                },
+                "locationMilestones": [
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "VEHICLE_ARRIVED"
+                  },
+                  {
+                    "reached": false,
+                    "locationMilestoneType": "CARGO_DELIVERED"
+                  }
+                ]
+              }
+            ],
+            "fromLocation": {
+              "locationCode": "FRFNI",
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "internationalName": "NIMES",
+              "zipCode": "30000"
+            },
+            "toLocation": {
+              "countryCode": "FR",
+              "countryName": "FRANCE",
+              "freeTextLocation": "OLONNE SUR MER",
+              "zipCode": "85340"
+            }
+          },
+          "milestoneInfo": {
+            "currentStage": "IN_TRANSIT",
+            "currentMilestone": {
+              "type": "TRANSPORT_INFORMATION_MILESTONE",
+              "actualAchievementDateTime": {
+                "flexDateTime": {
+                  "date": "2025-12-24",
+                  "time": "11:01",
+                  "offset": "+01:00"
+                },
+                "dateTime": "2025-12-24T11:01+01:00",
+                "condition": "ACTUAL",
+                "explanation": {
+                  "source": "STATUS",
+                  "statusCode": "0A03"
+                }
+              },
+              "key": {
+                "transportInformationMilestoneType": "DELIVERY_ATTEMPT_FAILED"
+              }
+            },
+            "milestoneDates": [
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2025-12-22",
+                    "time": "15:43",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2025-12-22T15:43+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1000"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_ARRIVED"
+                }
+              },
+              {
+                "type": "ROUTE_LOCATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2025-12-23",
+                    "time": "13:41",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2025-12-23T13:41+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "1300"
+                  }
+                },
+                "city": "Gallargues-Le-Montueux",
+                "countryCode": "FR",
+                "key": {
+                  "routeLocationType": "DEPARTURE",
+                  "locationMilestoneType": "VEHICLE_DEPARTED"
+                }
+              },
+              {
+                "type": "TRANSPORT_INFORMATION_MILESTONE",
+                "actualAchievementDateTime": {
+                  "flexDateTime": {
+                    "date": "2025-12-24",
+                    "time": "11:01",
+                    "offset": "+01:00"
+                  },
+                  "dateTime": "2025-12-24T11:01+01:00",
+                  "condition": "ACTUAL",
+                  "explanation": {
+                    "source": "STATUS",
+                    "statusCode": "0A03"
+                  }
+                },
+                "key": {
+                  "transportInformationMilestoneType": "DELIVERY_ATTEMPT_FAILED"
+                }
+              }
+            ]
+          }
+        },
+        "emissionInfo": {
+          "co2e": {}
+        },
+        "links": {
+          "documents": "https://gateway.api.kuehne-nagel.com/transport/execution/documentation/shipment/v3/shipments/shipment-id%3A401002264/documents"
+        }
+      }
+    ],
+    "raw_search": [
+      {
+        "shipmentId": 537462731,
+        "trackingNumber": "RWM009865962",
+        "modeOfTransport": "ROAD",
+        "currentStage": "IN_TRANSIT",
+        "shipmentCreationDateTime": "2026-12-17T14:21:48Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A537462731"
+      },
+      {
+        "shipmentId": 537462667,
+        "trackingNumber": "RWM009858002",
+        "modeOfTransport": "ROAD",
+        "currentStage": "IN_TRANSIT",
+        "shipmentCreationDateTime": "2026-12-17T14:21:48Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A537462667"
+      },
+      {
+        "shipmentId": 537462665,
+        "trackingNumber": "RWM009864811",
+        "modeOfTransport": "ROAD",
+        "currentStage": "IN_TRANSIT",
+        "shipmentCreationDateTime": "2026-12-17T14:21:48Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A537462665"
+      },
+      {
+        "shipmentId": 537462655,
+        "trackingNumber": "RWM009864753",
+        "modeOfTransport": "ROAD",
+        "currentStage": "IN_TRANSIT",
+        "shipmentCreationDateTime": "2026-12-17T14:21:48Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A537462655"
+      },
+      {
+        "shipmentId": 537462421,
+        "trackingNumber": "RWM009865789",
+        "modeOfTransport": "ROAD",
+        "currentStage": "IN_TRANSIT",
+        "shipmentCreationDateTime": "2026-12-17T14:21:48Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A537462421"
+      },
+      {
+        "shipmentId": 537451885,
+        "trackingNumber": "RWM009864538",
+        "modeOfTransport": "ROAD",
+        "currentStage": "IN_TRANSIT",
+        "shipmentCreationDateTime": "2026-12-17T14:21:48Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A537451885"
+      },
+      {
+        "shipmentId": 537321234,
+        "trackingNumber": "RWM009851064",
+        "modeOfTransport": "ROAD",
+        "currentStage": "IN_TRANSIT",
+        "shipmentCreationDateTime": "2026-12-16T13:25:01Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A537321234"
+      },
+      {
+        "shipmentId": 531134343,
+        "trackingNumber": "RWM009324216",
+        "modeOfTransport": "ROAD",
+        "currentStage": "BOOKED",
+        "shipmentCreationDateTime": "2026-10-21T12:18:28Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A531134343"
+      },
+      {
+        "shipmentId": 402047203,
+        "trackingNumber": "26E005048064",
+        "modeOfTransport": "ROAD",
+        "currentStage": "BOOKED",
+        "shipmentCreationDateTime": "2026-01-09T15:32:36Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A402047203"
+      },
+      {
+        "shipmentId": 401340641,
+        "trackingNumber": "25E005041478",
+        "modeOfTransport": "ROAD",
+        "currentStage": "BOOKED",
+        "shipmentCreationDateTime": "2025-12-31T14:18:27Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A401340641"
+      },
+      {
+        "shipmentId": 401340634,
+        "trackingNumber": "25E005041506",
+        "modeOfTransport": "ROAD",
+        "currentStage": "BOOKED",
+        "shipmentCreationDateTime": "2025-12-31T14:18:26Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A401340634"
+      },
+      {
+        "shipmentId": 401224547,
+        "trackingNumber": "25A120757977",
+        "modeOfTransport": "ROAD",
+        "currentStage": "IN_TRANSIT",
+        "shipmentCreationDateTime": "2025-12-29T13:18:37Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A401224547"
+      },
+      {
+        "shipmentId": 401002264,
+        "trackingNumber": "25A120680957",
+        "modeOfTransport": "ROAD",
+        "currentStage": "IN_TRANSIT",
+        "shipmentCreationDateTime": "2025-12-22T15:19:49Z",
+        "self": "https://gateway.api.kuehne-nagel.com/track-trace/shipment/v2/shipments/shipment-id%3A401002264"
+      }
+    ]
+  },
+  "delivery_performance": {
+    "window_days": 90,
+    "total_delivered": 0,
+    "lead_times": [],
+    "buckets": {
+      "total": 0
+    }
+  }
+}
